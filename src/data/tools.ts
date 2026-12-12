@@ -372,18 +372,18 @@ export const tools: AITool[] = [
  
 
   // Audio, voice and music
-  {
-    id: "elevenlabs",
-    name: "ElevenLabs",
-    slug: "elevenlabs",
-    description: "Generate realistic AI speech, voiceovers and multilingual audio.",
-    category: "AI Audio",
-    pricing: "paid",
-    websiteUrl: "https://elevenlabs.io/",
-    affiliateApproved: false,
-    logo: "",
-    featured: true,
-  },
+{
+  id: "elevenlabs",
+  name: "ElevenLabs",
+  slug: "elevenlabs",
+  description: "Generate realistic AI speech, voiceovers and multilingual audio.",
+  category: "AI Audio",
+  pricing: "paid",
+  websiteUrl: "https://elevenlabs.io/",
+  affiliateApproved: false,
+  logo: "https://cdn.simpleicons.org/elevenlabs",
+  featured: true,
+},
   {
     id: "suno",
     name: "Suno",
