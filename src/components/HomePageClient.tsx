@@ -15,6 +15,7 @@ import {
   FaLinkedin,
 } from "react-icons/fa";
 import { tools } from "../data/tools";
+import AdsterraBanner from "./AdsterraBanner";
 
 const categoryIcons: Record<string, ElementType> = {
   "AI Chatbots": Sparkles,
@@ -508,7 +509,7 @@ export default function HomePageClient() {
           </p>
         </div>
       </section>
-
+<AdsterraBanner />
       {/* FOOTER */}
       <footer id="contact" className="scroll-mt-20 bg-[#f5f1ff]">
         <div className="mx-auto grid max-w-7xl grid-cols-1 gap-9 px-5 py-12 sm:grid-cols-2 lg:grid-cols-[1.15fr_0.75fr_0.95fr_1.15fr] lg:gap-10 lg:px-8">
