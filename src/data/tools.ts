@@ -159,6 +159,18 @@ export const tools: AITool[] = [
     featured: true,
   },
   {
+  id: "freepik-ai",
+  name: "Freepik AI",
+  slug: "freepik-ai",
+  description: "AI image generator and creative suite for producing illustrations, product images, stock-style visuals and design assets.",
+  category: "AI Image",
+  pricing: "paid",
+  websiteUrl: "https://referral.magnific.com/mzba6Gz7",
+  affiliateApproved: true,
+  logo: "",
+  featured: false,
+},
+  {
     id: "ideogram",
     name: "Ideogram",
     slug: "ideogram",
@@ -2678,6 +2690,7 @@ export const tools: AITool[] = [
   featured: false,
 },// AI Image Generation and Editing
 
+
 {
   id: "chatgpt-images",
   name: "ChatGPT Images",
@@ -2754,18 +2767,7 @@ export const tools: AITool[] = [
   logo: "",
   featured: false,
 },
-{
-  id: "freepik-ai",
-  name: "Freepik AI",
-  slug: "freepik-ai",
-  description: "AI image generator and creative suite for producing illustrations, product images, stock-style visuals and design assets.",
-  category: "AI Image",
-  pricing: "paid",
-  websiteUrl: "https://www.freepik.com/ai",
-  affiliateApproved: false,
-  logo: "",
-  featured: false,
-},
+
 {
   id: "playground-ai",
   name: "Playground AI",

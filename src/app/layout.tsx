@@ -33,6 +33,10 @@ export const metadata: Metadata = {
     index: true,
     follow: true,
   },
+  other: {
+    "impact-site-verification":
+      "5153eeca-5d81-42b2-8523-0c147d7930bc",
+  },
 };
 
 export default function RootLayout({
