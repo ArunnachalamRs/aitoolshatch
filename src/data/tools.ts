@@ -257,6 +257,18 @@ export const tools: AITool[] = [
 
   // AI video
   {
+  id: "higgsfield-ai",
+  name: "Higgsfield AI",
+  slug: "higgsfield-ai",
+  description: "AI video creation platform offering cinematic camera movements, character consistency and advanced visual effects.",
+  category: "AI Video",
+  pricing: "paid",
+  websiteUrl: "https://higgsfield.ai?fpr=arunnachalam-39ff0f",
+  affiliateApproved: true,
+  logo: "",
+  featured: false,
+},
+  {
     id: "runway",
     name: "Runway",
     slug: "runway",
@@ -403,8 +415,8 @@ export const tools: AITool[] = [
     description: "Create songs and music from text prompts and creative ideas.",
     category: "AI Music",
     pricing: "paid",
-    websiteUrl: "https://suno.com/",
-    affiliateApproved: false,
+    websiteUrl: "https://suno.com/invite/@visualstudiocode2002",
+    affiliateApproved: true,
     logo: "",
     featured: true,
   },
@@ -3673,6 +3685,30 @@ export const tools: AITool[] = [
   featured: false,
 },
 // AI Presentations - Additional Tools
+{
+  id: "decktopus",
+  name: "Decktopus",
+  slug: "decktopus",
+  description: "AI presentation generator for creating business presentations, pitch decks, sales slides and professional slide designs.",
+  category: "AI Presentations",
+  pricing: "paid",
+  websiteUrl: "https://www.decktopus.com/?via=arunnachalam",
+  affiliateApproved: true,
+  logo: "",
+  featured: false,
+},
+{
+  id: "magicslides",
+  name: "MagicSlides",
+  slug: "magicslides",
+  description: "AI slide generator that converts text, topics, YouTube videos and documents into editable Google Slides presentations.",
+  category: "AI Presentations",
+  pricing: "paid",
+  websiteUrl: "https://www.magicslides.app/?via=arunnachalam",
+  affiliateApproved: false,
+  logo: "",
+  featured: false,
+},
 
 {
   id: "powerpoint-copilot",
@@ -3746,18 +3782,7 @@ export const tools: AITool[] = [
   logo: "",
   featured: false,
 },
-{
-  id: "decktopus",
-  name: "Decktopus",
-  slug: "decktopus",
-  description: "AI presentation generator for creating business presentations, pitch decks, sales slides and professional slide designs.",
-  category: "AI Presentations",
-  pricing: "paid",
-  websiteUrl: "https://www.decktopus.com/",
-  affiliateApproved: false,
-  logo: "",
-  featured: false,
-},
+
 {
   id: "presentations-ai",
   name: "Presentations.AI",
@@ -3842,18 +3867,7 @@ export const tools: AITool[] = [
   logo: "",
   featured: false,
 },
-{
-  id: "magicslides",
-  name: "MagicSlides",
-  slug: "magicslides",
-  description: "AI slide generator that converts text, topics, YouTube videos and documents into editable Google Slides presentations.",
-  category: "AI Presentations",
-  pricing: "paid",
-  websiteUrl: "https://www.magicslides.app/",
-  affiliateApproved: false,
-  logo: "",
-  featured: false,
-},
+
 {
   id: "slidesgo-ai",
   name: "Slidesgo AI Presentation Maker",
@@ -4611,6 +4625,8 @@ export const tools: AITool[] = [
   logo: "",
   featured: false,
 },
+
+
 {
   id: "google-flow",
   name: "Google Flow",
@@ -4647,18 +4663,7 @@ export const tools: AITool[] = [
   logo: "",
   featured: false,
 },
-{
-  id: "higgsfield-ai",
-  name: "Higgsfield AI",
-  slug: "higgsfield-ai",
-  description: "AI video creation platform offering cinematic camera movements, character consistency and advanced visual effects.",
-  category: "AI Video",
-  pricing: "paid",
-  websiteUrl: "https://higgsfield.ai/",
-  affiliateApproved: false,
-  logo: "",
-  featured: false,
-},
+
 {
   id: "ltx-studio",
   name: "LTX Studio",
